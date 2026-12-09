@@ -227,7 +227,7 @@ ol {
   gap: var(--space-lg);
 }
 
-.cart-toggle-btn {
+.-toggle-btn {
   position: relative;
   display: flex;
   align-items: center;
@@ -236,11 +236,15 @@ ol {
   transition: transform var(--transition-fast);
 }
 
+.cart-toggle-btn img {
+  filter: invert(1);
+}
+
 .cart-toggle-btn:hover {
   transform: scale(1.05);
 }
 
-.cart-badge {
+cart .cart-badge {
   position: absolute;
   top: -4px;
   right: -6px;
