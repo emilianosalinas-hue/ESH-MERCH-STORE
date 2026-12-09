@@ -8,7 +8,7 @@ const STORE_CONFIG = {
   artistName: "ESH",
   currency: "MXN",
   // Número de WhatsApp receptor de pedidos (Modificar con el número oficial)
-  whatsappNumber: "5215500000000",
+  whatsappNumber: "522481292149",
   orderMessagePrefix: "Hola ESH Store, quiero confirmar mi pedido desde la tienda web:",
 };
 
@@ -82,24 +82,23 @@ const PRODUCTS = [
   },
   {
     id: "esh-accessory-tag",
-    name: "Llavero / Tag Metálico Mask Cherub",
+    name: "ESH Logo – Llavero Metálico",
     category: "accesorios",
-    badge: "EN PRODUCCIÓN",
+    badge: "DROP 01 // SACRED & FALLEN",
     price: 250,
     priceFormatted: "$250 MXN",
     isProvisionalPrice: true,
-    description: "Placa metálica grabada en relieve con esmaltado carmesí y cadena reforzada.",
+    description: "Tag metálico Mask Cherub con acabado plateado, detalles oscuros y diseño inspirado en la identidad visual de ESH.",
     sizes: ["ÚNICO"],
     colors: [
       { name: "Plata / Negro", hex: "#888888" }
     ],
-    // Recurso provisional identificado
     images: {
-      front: "assets/img/placeholders/placeholder-accessory.svg",
-      back: "assets/img/placeholders/placeholder-accessory.svg",
-      angle: "assets/img/placeholders/placeholder-accessory.svg"
+      front: "assets/img/products/llavero-mask-cherub-esh.png",
+      back: "assets/img/products/llavero-mask-cherub-esh.png",
+      angle: "assets/img/products/llavero-mask-cherub-esh.png"
     },
-    inStock: false,
-    isPrototype: true
-  }
+    inStock: true,
+    isPrototype: false
+  },
 ];

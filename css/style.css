@@ -6,7 +6,9 @@
 @import url('variables.css');
 
 /* --- Reset & Base Primitives --- */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -27,7 +29,8 @@ body {
   overflow-x: hidden;
 }
 
-img, svg {
+img,
+svg {
   display: block;
   max-width: 100%;
   height: auto;
@@ -46,7 +49,8 @@ button {
   color: inherit;
 }
 
-ul, ol {
+ul,
+ol {
   list-style: none;
 }
 
@@ -132,8 +136,13 @@ ul, ol {
 }
 
 @keyframes ticker-slide {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
 }
 
 /* --- Navigation Header --- */
@@ -461,6 +470,7 @@ ul, ol {
 .product-gallery-sequence[data-view="back"] .product-img.img-seq-back {
   opacity: 1;
 }
+
 .product-gallery-sequence[data-view="back"] .product-img.img-seq-angle,
 .product-gallery-sequence[data-view="back"] .product-img.img-seq-front {
   opacity: 0;
@@ -469,6 +479,7 @@ ul, ol {
 .product-gallery-sequence[data-view="angle"] .product-img.img-seq-angle {
   opacity: 1;
 }
+
 .product-gallery-sequence[data-view="angle"] .product-img.img-seq-back,
 .product-gallery-sequence[data-view="angle"] .product-img.img-seq-front {
   opacity: 0;
@@ -477,6 +488,7 @@ ul, ol {
 .product-gallery-sequence[data-view="front"] .product-img.img-seq-front {
   opacity: 1;
 }
+
 .product-gallery-sequence[data-view="front"] .product-img.img-seq-back,
 .product-gallery-sequence[data-view="front"] .product-img.img-seq-angle {
   opacity: 0;
@@ -602,7 +614,7 @@ ul, ol {
   position: absolute;
   inset: 0;
   background: radial-gradient(circle at center, transparent 45%, rgba(0, 0, 0, 0.4) 85%, #000000 100%),
-              linear-gradient(to bottom, rgba(10, 10, 10, 0.5) 0%, transparent 15%, transparent 85%, rgba(10, 10, 10, 0.95) 100%);
+    linear-gradient(to bottom, rgba(10, 10, 10, 0.5) 0%, transparent 15%, transparent 85%, rgba(10, 10, 10, 0.95) 100%);
   pointer-events: none;
 }
 
@@ -732,7 +744,8 @@ ul, ol {
   }
 
   .nav-links {
-    display: none; /* Accessible via mobile menu */
+    display: none;
+    /* Accessible via mobile menu */
   }
 
   .brand-logo-img {
@@ -771,4 +784,25 @@ ul, ol {
   .footer-logo-img {
     height: 32px;
   }
+}
+
+
+.footer-instagram-text strong {
+  font-size: 0.75rem;
+  letter-spacing: 0.07em;
+}
+
+.footer-instagram-text small {
+  font-size: 0.75rem;
+  color: var(--text-dark-muted);
+}
+
+.footer-instagram-arrow {
+  margin-left: 8px;
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+.footer-instagram-link:hover .footer-instagram-arrow {
+  transform: translate(3px, -3px);
 }
