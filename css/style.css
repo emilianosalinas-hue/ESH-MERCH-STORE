@@ -236,8 +236,8 @@ ol {
   transition: transform var(--transition-fast);
 }
 
-.cart-toggle-btn img {
-  filter: invert(1);
+.nav-actions .cart-toggle-btn img {
+  filter: invert(1) !important;
 }
 
 .cart-toggle-btn:hover {
